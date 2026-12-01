@@ -1,0 +1,66 @@
+@font-face {
+    font-family: "Norse Bold";
+    src: url(pictures/norse/Norsebold.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.background-image {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-column {
+    width: 40%;
+    height: 100%;
+    position: relative;
+}
+
+.background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-credit {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+.sidebar {
+    position: absolute;
+    top: 15%;
+    left: 0;
+    width: 100%;
+    height: 25%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Norse Bold", sans-serif;
+    color: white;
+    font-size: 80px; 
+}
+
+.sidebar-logo {
+    height: 90%;
+}
